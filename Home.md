@@ -2,5 +2,5 @@
 
 AI-Powered Terminal Coding Assistant  
 
-<sup>**Version:** 1.0.0 | </sup><sup>**Date:** October 26, 2024 | </sup><sup>**Copyright:** © 2024 Acrotron</sup> 
+<sup>**Version:** 1.0.0 | </sup><sup>**Date:** October 21, 2025 | </sup><sup>**Copyright:** © 2025 Acrotron</sup> 
 
