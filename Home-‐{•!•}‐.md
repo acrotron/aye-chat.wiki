@@ -1,4 +1,5 @@
-### ‐{•!•}‐ Aye Chat: Official Documentation
+Aye Chat: Official Documentation
+---
 
 AI-Powered Terminal Coding Assistant  
 
