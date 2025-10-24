@@ -1,2 +1,1 @@
-This document provides a comprehensive guide to installing, configuring, and using Aye Chat to enhance your
-development workflow.
+This document sums up our vision and intent behind creating Aye Chat ecosystem.
