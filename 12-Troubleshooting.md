@@ -5,6 +5,22 @@ here, consider adding it to our [GitHub](https://github.com/acrotron/aye-chat/is
 
 ## Troubleshooting
 
+### Windows PATH Issue
+**Symptom:**
+You receive a `'aye' is not recognized as an internal or external command` error when trying to use 'aye chat' or 'aye auth login'.
+
+**Cause:**
+When Python is installed on Windows, its `Scripts` directory (where `pip`-installed CLI tools land) is not always added to `PATH`. This is a known Python-on-Windows limitation and affects many tools beyond just Aye Chat.
+
+**Solution:**
+1.  **Use the Windows Installer (Recommended):** The easiest fix is to avoid the problem entirely is by using the official installer, which handles PATH setup automatically.   
+
+- Download [aye-chat-setup.exe](https://github.com/acrotron/aye-chat/releases/latest/download/aye-chat-setup.exe)
+- Run the installer
+- When prompted, keep **"Add the application directory to your PATH"** checked
+- Open a new terminal and type `aye chat`
+
+
 ### Authentication and Authorization Errors
 
 **Symptom:**
