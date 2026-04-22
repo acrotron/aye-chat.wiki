@@ -20,6 +20,7 @@ When Python is installed on Windows, its `Scripts` directory (where `pip`-instal
 - When prompted, keep **"Add the application directory to your PATH"** checked
 - Open a new terminal and type `aye chat`
 
+See more at [Windows Installer](https://github.com/acrotron/aye-chat/wiki/03-Windows-Installer)
 
 ### Authentication and Authorization Errors
 
