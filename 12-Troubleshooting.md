@@ -5,7 +5,7 @@ here, consider adding it to our [GitHub](https://github.com/acrotron/aye-chat/is
 
 ## Troubleshooting
 
-### Windows PATH Issue
+### Windows 'aye' is not recognized Issue
 **Symptom:**
 You receive a `'aye' is not recognized as an internal or external command` error when trying to use 'aye chat' or 'aye auth login'.
 
