@@ -1,4 +1,4 @@
-# SonarQube Plugin (`sq`) \u2014 User Guide
+# SonarQube Plugin (`sq`) User Guide
 
 The SonarQube plugin lets you pull findings (issues) from a SonarQube or
 SonarCloud instance directly into your Aye Chat session, so the AI has
@@ -19,19 +19,19 @@ the SonarQube Web API (`/api/issues/search`).
 
 Typical use cases:
 
-- \u201c@sq my_project \u2014 triage the top BUG findings and propose fixes.\u201d
-- \u201cFetch all CRITICAL vulnerabilities from SonarCloud and summarize them.\u201d
-- \u201cUse SonarQube findings as a starting point for a cleanup PR.\u201d
+- @sq my_project triage the top BUG findings and propose fixes.
+- Fetch all CRITICAL vulnerabilities from SonarCloud and summarize them.
+- Use SonarQube findings as a starting point for a cleanup PR.
 
 ---
 
 ## 2. Installation
 
 The plugin ships as part of Aye Chat (once merged). No extra install step is
-required \u2014 it is auto-discovered by the plugin manager from
+required it is auto-discovered by the plugin manager from
 `src/aye/plugins/sonarqube.py`.
 
-To confirm it\u2019s loaded, start a chat with verbose on:
+To confirm it's loaded, start a chat with verbose on:
 
 ```
 verbose on
@@ -94,11 +94,11 @@ sonarqube_token=squ_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ### Getting a SonarQube token
 
-- **SonarCloud:** *My Account \u2192 Security \u2192 Generate Tokens*.
-- **Self-hosted SonarQube:** *User menu \u2192 My Account \u2192 Security \u2192 Generate Tokens*.
+- **SonarCloud:** *My Account Security Generate Tokens*.
+- **Self-hosted SonarQube:** *User menu My Account -> Security -> Generate Tokens*.
 
 The plugin authenticates via HTTP Basic Auth with `(token, "")`, which is
-SonarQube\u2019s documented approach.
+SonarQube's documented approach.
 
 ---
 
@@ -120,7 +120,7 @@ Uses the server URL from env/config.
 
 ### 4.2 By SonarQube issues URL
 
-Paste a URL copied from the SonarQube UI \u201cIssues\u201d page:
+Paste a URL copied from the SonarQube UI Issues page:
 
 ```
 sq https://sonarcloud.io/project/issues?id=my_org_my_project
@@ -128,7 +128,7 @@ sq https://sonarcloud.io/project/issues?id=my_org_my_project
 
 The plugin extracts:
 
-- `id` \u2192 project key
+- `id` project key
 - `severities`, `types`, `statuses`, `resolved`, `branch`, `pullRequest`
   if present in the URL query string
 
@@ -150,15 +150,15 @@ All parameters are optional unless noted.
 
 | Parameter      | Values / type                    | Default | Meaning |
 |----------------|----------------------------------|---------|---------|
-| `project_key`  | string                           | \u2014       | Project key (if not given as positional input). |
-| `url`          | string                           | \u2014       | Alternative to positional input. |
-| `severities`   | comma-list / list                | \u2014       | `INFO,MINOR,MAJOR,CRITICAL,BLOCKER` |
-| `types`        | comma-list / list                | \u2014       | `BUG,VULNERABILITY,CODE_SMELL` |
-| `statuses`     | comma-list / list                | \u2014       | `OPEN,CONFIRMED,REOPENED,RESOLVED,CLOSED` |
+| `project_key`  | string                           | —       | Project key (if not given as positional input). |
+| `url`          | string                           | —       | Alternative to positional input. |
+| `severities`   | comma-list / list                | —      | `INFO,MINOR,MAJOR,CRITICAL,BLOCKER` |
+| `types`        | comma-list / list                | —       | `BUG,VULNERABILITY,CODE_SMELL` |
+| `statuses`     | comma-list / list                | —       | `OPEN,CONFIRMED,REOPENED,RESOLVED,CLOSED` |
 | `resolved`     | bool                             | `false` | Send `resolved=false` to fetch unresolved findings only. Set `true` to include resolved ones. |
-| `branch`       | string                           | \u2014       | Branch name. |
-| `pull_request` | string / int                     | \u2014       | Pull request ID. |
-| `page_size`    | int (1\u2013500)                      | `50`    | Page size for the API call. |
+| `branch`       | string                           | —       | Branch name. |
+| `pull_request` | string / int                     | —      | Pull request ID. |
+| `page_size`    | int (1—500)                      | `50`    | Page size for the API call. |
 | `max_pages`    | int                              | `1`     | Maximum number of pages to fetch. |
 | `max_total`    | int                              | `500`   | Hard cap on total issues returned across pages. |
 | `verbose`      | bool                             | `false` | Extra logging to the terminal. |
@@ -214,14 +214,14 @@ Fetched 50 SonarQube issue(s) for 'my_project_key' (total available: 123).
 
 ## 7. Combining with the AI
 
-Because the plugin returns structured JSON, it\u2019s easy to chain into AI
+Because the plugin returns structured JSON, it's easy to chain into AI
 prompts. Common workflows:
 
 1. Run `sq my_project_key --severities=CRITICAL` to fetch the worst issues.
 2. Ask the AI to prioritize, group, or fix them:
-   - \u201cTriage these findings and propose fixes for the top 5.\u201d
-   - \u201cGroup these issues by file and suggest a refactor order.\u201d
-   - \u201cFor each BUG, propose a minimal code change and explain why.\u201d
+   - "Triage these findings and propose fixes for the top 5."
+   - "Group these issues by file and suggest a refactor order."
+   - "For each BUG, propose a minimal code change and explain why."
 
 You can also include specific project files alongside the findings:
 
@@ -233,10 +233,10 @@ with src/foo.py, src/bar.py: fix the SonarQube CRITICAL bugs reported in these f
 
 ## 8. Troubleshooting
 
-### \u201cSonarQube server URL is not configured\u201d
+### "SonarQube server URL is not configured"
 - Set `AYE_SONARQUBE_URL` or `sonarqube_url`, **or** pass a full issues URL.
 
-### \u201cSonarQube project key is required\u201d
+### "SonarQube project key is required"
 - Provide a positional argument: `sq <projectKey>` or `sq <url>`.
 
 ### `HTTP 401` / `HTTP 403`
@@ -268,8 +268,8 @@ with src/foo.py, src/bar.py: fix the SonarQube CRITICAL bugs reported in these f
 - The plugin never prints or logs your SonarQube token or the
   `Authorization` header.
 - Requests go directly from your machine to your configured SonarQube /
-  SonarCloud server \u2014 Aye Chat does not proxy them.
-- Respect your organization\u2019s policy for API tokens; prefer env vars over
+  SonarCloud server - Aye Chat does not proxy them.
+- Respect your organization's policy for API tokens; prefer env vars over
   committing tokens into config files.
 
 ---
