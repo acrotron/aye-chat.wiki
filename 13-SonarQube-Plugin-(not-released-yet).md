@@ -19,9 +19,9 @@ the SonarQube Web API (`/api/issues/search`).
 
 Typical use cases:
 
-- @sq my_project triage the top BUG findings and propose fixes.
-- Fetch all CRITICAL vulnerabilities from SonarCloud and summarize them.
-- Use SonarQube findings as a starting point for a cleanup PR.
+- "@sq my_project triage the top BUG findings and propose fixes."
+- "Fetch all CRITICAL vulnerabilities from SonarCloud and summarize them."
+- "Use SonarQube findings as a starting point for a cleanup PR."
 
 ---
 
