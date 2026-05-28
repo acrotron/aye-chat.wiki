@@ -1,9 +1,6 @@
-<details>
-<summary><strong>[Vision](01-Vision-‐{•!•}‐)</strong></summary>
+U+25B6[Vision](01-Vision-‐{•!•}‐)
 
-- [Vision](01-Vision-‐{•!•}‐)
 
-</details>
 
 <details>
 <summary><strong>Getting Started</strong></summary>
