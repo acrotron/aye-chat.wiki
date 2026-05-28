@@ -41,7 +41,7 @@ When a valid URL is processed, the plugin fetches the following structured data 
 *   **Organization:** Priority, Area Path, Iteration Path, Tags
 *   **History:** Comments (including author, text, and timestamp)
 
-## Technical Details / Resilience
+## Technical Details
 
 *   **Connection Reuse:** The plugin uses a single HTTP session to fetch both the work item data and its comments, improving speed and reliability.
 *   **Windows Compatibility:** Forces HTTP/1.1 to avoid common connection reset issues (`WinError 10054`) on Windows environments.
