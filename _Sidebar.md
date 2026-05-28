@@ -225,8 +225,8 @@
 
 - [Azure Dev Ops Plugin](16-Azure-Dev-Ops-Plugin)
 - [Configuration](16-Azure-Dev-Ops-Plugin#configuration)
-- [Authentication](16-Azure-Dev-Ops-Plugin#authentication-(Required)
-- [SSL Verification](16-Azure-Dev-Ops-Plugin#ssl-verification-(Optional)
+- [Authentication](16-Azure-Dev-Ops-Plugin#authentication-Required)
+- [SSL Verification](16-Azure-Dev-Ops-Plugin#ssl-verification-Optional)
 - [Supported URLs](16-Azure-Dev-Ops-Plugin#supported-urls
 - [Data Extracted](16-Azure-Dev-Ops-Plugin#data-extracted
 - [Technical Details](16-Azure-Dev-Ops-Plugin#technical-details-/-resilience
