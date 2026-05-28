@@ -1,4 +1,4 @@
-U+25B6[Vision](01-Vision-‐{•!•}‐)
+&#x25B6;&#xFE0E; [Vision](01-Vision-‐{•!•}‐)
 
 
 
