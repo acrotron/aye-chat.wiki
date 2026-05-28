@@ -1,5 +1,5 @@
 <details>
-<summary><strong>Vision</strong></summary>
+<summary><strong>[Vision](01-Vision-‐{•!•}‐)</strong></summary>
 
 - [Vision](01-Vision-‐{•!•}‐)
 
