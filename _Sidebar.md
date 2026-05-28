@@ -8,7 +8,7 @@
 <details>
 <summary><strong>Getting Started</strong></summary>
 
-- [Getting Started](02-Getting-Started.md)
+- [Getting Started](02-Getting-Started)
 - [Prerequisites](02-Getting-Started.md#prerequisites)
 - [Step 1: Installation](02-Getting-Started.md#step-1-installation)
 - [Step 2: Authentication](02-Getting-Started.md#step-2-authentication)
