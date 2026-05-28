@@ -1,177 +1,177 @@
 <details>
 <summary><strong>Vision</strong></summary>
 
-- [Vision](01-Vision-‐{•!•}‐.md)
+- [Vision](01-Vision-‐{•!•}‐)
 
 </details>
 
 <details>
 <summary><strong>Getting Started</strong></summary>
 
-- [Getting Started](02-Getting-Started.md)
-- [Prerequisites](02-Getting-Started.md#prerequisites)
-- [Step 1: Installation](02-Getting-Started.md#step-1-installation)
-- [Step 2: Authentication](02-Getting-Started.md#step-2-authentication)
-- [Step 3: Start Your First Session](02-Getting-Started.md#step-3-start-your-first-session)
-- [What's Next?](02-Getting-Started.md#whats-next)
+- [Getting Started](02-Getting-Started)
+- [Prerequisites](02-Getting-Started#prerequisites)
+- [Step 1: Installation](02-Getting-Started#step-1-installation)
+- [Step 2: Authentication](02-Getting-Started#step-2-authentication)
+- [Step 3: Start Your First Session](02-Getting-Started#step-3-start-your-first-session)
+- [What's Next?](02-Getting-Started#whats-next)
 
 </details>
 
 <details>
 <summary><strong>Windows Installer</strong></summary>
 
-- [Windows Installer](03-Windows-Installer.md)
-- [Aye Chat for Windows: Installer Guide](03-Windows-Installer.md#aye-chat-for-windows-installer-guide)
-- [Why Use the Installer?](03-Windows-Installer.md#why-use-the-installer)
-- [Installation Steps](03-Windows-Installer.md#installation-steps)
-- [How to Use Aye Chat](03-Windows-Installer.md#how-to-use-aye-chat)
-- [Updating Aye Chat](03-Windows-Installer.md#updating-aye-chat)
-- [Uninstallation](03-Windows-Installer.md#uninstallation)
+- [Windows Installer](03-Windows-Installer)
+- [Aye Chat for Windows: Installer Guide](03-Windows-Installer#aye-chat-for-windows-installer-guide)
+- [Why Use the Installer?](03-Windows-Installer#why-use-the-installer)
+- [Installation Steps](03-Windows-Installer#installation-steps)
+- [How to Use Aye Chat](03-Windows-Installer#how-to-use-aye-chat)
+- [Updating Aye Chat](03-Windows-Installer#updating-aye-chat)
+- [Uninstallation](03-Windows-Installer#uninstallation)
 
 </details>
 
 <details>
 <summary><strong>Commands</strong></summary>
 
-- [Commands](04-Commands.md)
-- [Global Options](04-Commands.md#global-options)
-- [aye --help](04-Commands.md#aye---help)
-- [aye --version](04-Commands.md#aye---version)
-- [Authentication (`aye auth`)](04-Commands.md#authentication-aye-auth)
-- [`aye auth login`](04-Commands.md#aye-auth-login)
-- [`aye auth logout`](04-Commands.md#aye-auth-logout)
-- [Staring a Chat Session](04-Commands.md#staring-a-chat-session)
-- [aye chat](04-Commands.md#aye-chat)
-- [Interactive Chat Commands](04-Commands.md#interactive-chat-commands)
-- [How Input is Processed](04-Commands.md#how-input-is-processed)
-- [Command Summary](04-Commands.md#command-summary)
-- [Detailed Command Explanations](04-Commands.md#detailed-command-explanations)
-  - [Core Interaction](04-Commands.md#core-interaction)
-  - [Shell Commands](04-Commands.md#shell-commands)
-  - [Session Management](04-Commands.md#session-management)
-  - [File & Context Management](04-Commands.md#file--context-management)
-  - [Response Management](04-Commands.md#response-management)
-  - [Change History & Snapshots](04-Commands.md#change-history--snapshots)
-  - [Configuration & Help](04-Commands.md#configuration--help)
-- [Command-Line Invocations (EXPERIMENTAL)](04-Commands.md#command-line-invocations-experimental)
-- [Snapshot Management (`aye snap`)](04-Commands.md#snapshot-management-aye-snap)
-  - [`aye snap history`](04-Commands.md#aye-snap-history)
-  - [`aye snap show`](04-Commands.md#aye-snap-show)
-  - [`aye snap restore`](04-Commands.md#aye-snap-restore)
-  - [`aye snap keep`](04-Commands.md#aye-snap-keep)
-  - [`aye snap cleanup`](04-Commands.md#aye-snap-cleanup)
-- [Configuration (EXPERIMENTAL)](04-Commands.md#configuration-experimental)
-- [`aye config`](04-Commands.md#aye-config)
+- [Commands](04-Commands)
+- [Global Options](04-Commands#global-options)
+- [aye --help](04-Commands#aye---help)
+- [aye --version](04-Commands#aye---version)
+- [Authentication (`aye auth`)](04-Commands#authentication-aye-auth)
+- [`aye auth login`](04-Commands#aye-auth-login)
+- [`aye auth logout`](04-Commands#aye-auth-logout)
+- [Staring a Chat Session](04-Commands#staring-a-chat-session)
+- [aye chat](04-Commands#aye-chat)
+- [Interactive Chat Commands](04-Commands#interactive-chat-commands)
+- [How Input is Processed](04-Commands#how-input-is-processed)
+- [Command Summary](04-Commands#command-summary)
+- [Detailed Command Explanations](04-Commands#detailed-command-explanations)
+  - [Core Interaction](04-Commands#core-interaction)
+  - [Shell Commands](04-Commands#shell-commands)
+  - [Session Management](04-Commands#session-management)
+  - [File & Context Management](04-Commands#file--context-management)
+  - [Response Management](04-Commands#response-management)
+  - [Change History & Snapshots](04-Commands#change-history--snapshots)
+  - [Configuration & Help](04-Commands#configuration--help)
+- [Command-Line Invocations (EXPERIMENTAL)](04-Commands#command-line-invocations-experimental)
+- [Snapshot Management (`aye snap`)](04-Commands#snapshot-management-aye-snap)
+  - [`aye snap history`](04-Commands#aye-snap-history)
+  - [`aye snap show`](04-Commands#aye-snap-show)
+  - [`aye snap restore`](04-Commands#aye-snap-restore)
+  - [`aye snap keep`](04-Commands#aye-snap-keep)
+  - [`aye snap cleanup`](04-Commands#aye-snap-cleanup)
+- [Configuration (EXPERIMENTAL)](04-Commands#configuration-experimental)
+- [`aye config`](04-Commands#aye-config)
 
 </details>
 
 <details>
 <summary><strong>Features</strong></summary>
 
-- [Features](05-Features.md)
-- [TL;DR](05-Features.md#tldr)
-- [Terminal‑native operation](05-Features.md#terminalnative-operation)
-- [Automatic file modification (optimistic flow)](05-Features.md#automatic-file-modification-optimistic-flow)
-- [Automatic version snapshots](05-Features.md#automatic-version-snapshots)
-- [Diff & one‑command restore](05-Features.md#diff--onecommand-restore)
-- [Full‑context source inclusion](05-Features.md#fullcontext-source-inclusion)
-- [Repo-level AI instructions (Skills & AGENTS.md)](05-Features.md#repo-level-ai-instructions-skills--agentsmd)
-- [RAG-powered context with automatic corruption recovery](05-Features.md#rag-powered-context-with-automatic-corruption-recovery)
-- [`.gitignore` + `.ayeignore` privacy boundaries](05-Features.md#gitignoreayeignore-privacy-boundaries)
-- [Plugin architecture](05-Features.md#plugin-architecture)
-- [Open‑source foundation](05-Features.md#opensource-foundation)
-- [Shell command execution plugin](05-Features.md#shell-command-execution-plugin)
-- [Web client with cross‑session sync](05-Features.md#web-client-with-crosssession-sync)
-- [File auto‑detection plugin](05-Features.md#file-autodetection-plugin)
-- [Command & file tab completer plugin](05-Features.md#command--file-tab-completer-plugin)
-- [Community & extensibility orientation](05-Features.md#community--extensibility-orientation)
+- [Features](05-Features)
+- [TL;DR](05-Features#tldr)
+- [Terminal‑native operation](05-Features#terminalnative-operation)
+- [Automatic file modification (optimistic flow)](05-Features#automatic-file-modification-optimistic-flow)
+- [Automatic version snapshots](05-Features#automatic-version-snapshots)
+- [Diff & one‑command restore](05-Features#diff--onecommand-restore)
+- [Full‑context source inclusion](05-Features#fullcontext-source-inclusion)
+- [Repo-level AI instructions (Skills & AGENTS)](05-Features#repo-level-ai-instructions-skills--agentsmd)
+- [RAG-powered context with automatic corruption recovery](05-Features#rag-powered-context-with-automatic-corruption-recovery)
+- [`.gitignore` + `.ayeignore` privacy boundaries](05-Features#gitignoreayeignore-privacy-boundaries)
+- [Plugin architecture](05-Features#plugin-architecture)
+- [Open‑source foundation](05-Features#opensource-foundation)
+- [Shell command execution plugin](05-Features#shell-command-execution-plugin)
+- [Web client with cross‑session sync](05-Features#web-client-with-crosssession-sync)
+- [File auto‑detection plugin](05-Features#file-autodetection-plugin)
+- [Command & file tab completer plugin](05-Features#command--file-tab-completer-plugin)
+- [Community & extensibility orientation](05-Features#community--extensibility-orientation)
 
 </details>
 
 ---
 
 <details>
-<summary><strong>AGENTS.md Integration</strong></summary>
+<summary><strong>AGENTS Integration</strong></summary>
 
-- [AGENTS.md Integration](06-AGENTS.md-Integration.md)
-- [How discovery works](06-AGENTS.md-Integration.md#how-discovery-works)
-- [Authoring guidelines](06-AGENTS.md-Integration.md#authoring-guidelines)
-- [Example](06-AGENTS.md-Integration.md#example)
-- [Troubleshooting](06-AGENTS.md-Integration.md#troubleshooting)
-- [FAQ](06-AGENTS.md-Integration.md#faq)
+- [AGENTS Integration](06-AGENTS-Integration)
+- [How discovery works](06-AGENTS-Integration#how-discovery-works)
+- [Authoring guidelines](06-AGENTS-Integration#authoring-guidelines)
+- [Example](06-AGENTS-Integration#example)
+- [Troubleshooting](06-AGENTS-Integration#troubleshooting)
+- [FAQ](06-AGENTS-Integration#faq)
 
 </details>
 
 <details>
 <summary><strong>Databricks</strong></summary>
 
-- [Databricks](07-Databricks.md)
-- [Get Started](07-Databricks.md#get-started)
-- [Environment Variables](07-Databricks.md#environment-variables)
-  - [Required](07-Databricks.md#required)
-  - [Optional](07-Databricks.md#optional)
-- [How It Works](07-Databricks.md#how-it-works)
-- [Chat History Lifecycle](07-Databricks.md#chat-history-lifecycle)
-- [Troubleshooting](07-Databricks.md#troubleshooting)
+- [Databricks](07-Databricks)
+- [Get Started](07-Databricks#get-started)
+- [Environment Variables](07-Databricks#environment-variables)
+  - [Required](07-Databricks#required)
+  - [Optional](07-Databricks#optional)
+- [How It Works](07-Databricks#how-it-works)
+- [Chat History Lifecycle](07-Databricks#chat-history-lifecycle)
+- [Troubleshooting](07-Databricks#troubleshooting)
 
 </details>
 
 <details>
 <summary><strong>OpenAI-Compatible Endpoint</strong></summary>
 
-- [OpenAI-Compatible Endpoint](08-OpenAI‐compatible-endpoint.md)
-- [Get Started](08-OpenAI‐compatible-endpoint.md#get-started)
-- [Clearing the config](08-OpenAI‐compatible-endpoint.md#clearing-the-config)
-- [Requirements & Tips](08-OpenAI‐compatible-endpoint.md#requirements--tips)
+- [OpenAI-Compatible Endpoint](08-OpenAI‐compatible-endpoint)
+- [Get Started](08-OpenAI‐compatible-endpoint#get-started)
+- [Clearing the config](08-OpenAI‐compatible-endpoint#clearing-the-config)
+- [Requirements & Tips](08-OpenAI‐compatible-endpoint#requirements--tips)
 
 </details>
 
 <details>
 <summary><strong>Skills</strong></summary>
 
-- [Skills](10-Skills.md)
-- [How to Create Skills](10-Skills.md#how-to-create-skills)
-- [How to Use Skills](10-Skills.md#how-to-use-skills)
-- [Example](10-Skills.md#example)
+- [Skills](10-Skills)
+- [How to Create Skills](10-Skills#how-to-create-skills)
+- [How to Use Skills](10-Skills#how-to-use-skills)
+- [Example](10-Skills#example)
 
 </details>
 
 <details>
 <summary><strong>Plugin Architecture</strong></summary>
 
-- [Plugin Architecture](09-Plugin-Architecture.md)
-- [Plugin Manager](09-Plugin-Architecture.md#plugin-manager)
-- [Plugin Structure (The Base Class)](09-Plugin-Architecture.md#plugin-structure-the-base-class)
-- [Required Properties & Methods](09-Plugin-Architecture.md#required-properties--methods)
-- [Optional Properties (with defaults)](09-Plugin-Architecture.md#optional-properties-with-defaults)
-- [Example Plugin Template](09-Plugin-Architecture.md#example-plugin-template)
-- [Test and Debug](09-Plugin-Architecture.md#test-and-debug)
-- [Helpful Tips](09-Plugin-Architecture.md#helpful-tips)
+- [Plugin Architecture](09-Plugin-Architecture)
+- [Plugin Manager](09-Plugin-Architecture#plugin-manager)
+- [Plugin Structure (The Base Class)](09-Plugin-Architecture#plugin-structure-the-base-class)
+- [Required Properties & Methods](09-Plugin-Architecture#required-properties--methods)
+- [Optional Properties (with defaults)](09-Plugin-Architecture#optional-properties-with-defaults)
+- [Example Plugin Template](09-Plugin-Architecture#example-plugin-template)
+- [Test and Debug](09-Plugin-Architecture#test-and-debug)
+- [Helpful Tips](09-Plugin-Architecture#helpful-tips)
 
 </details>
 
 <details>
 <summary><strong>Aye Chat API Usage Guide</strong></summary>
 
-- [Aye Chat API Usage Guide](11-Aye-Chat-API-Usage-Guide.md#aye-chat-api-usage-guide)
-- [Base URL](11-Aye-Chat-API-Usage-Guide.md#base-url)
-- [Authentication](11-Aye-Chat-API-Usage-Guide.md#authentication)
-- [Content type](11-Aye-Chat-API-Usage-Guide.md#content-type)
-- [Overview: async + pre-signed response URL](11-Aye-Chat-API-Usage-Guide.md#overview-async--pre-signed-response-url)
-- [Endpoint: `POST /invoke_cli`](11-Aye-Chat-API-Usage-Guide.md#endpoint-post-invoke_cli)
-  - [Request body (JSON)](11-Aye-Chat-API-Usage-Guide.md#request-body-json)
-  - [Response (JSON)](11-Aye-Chat-API-Usage-Guide.md#response-json)
-- [Polling `response_url`](11-Aye-Chat-API-Usage-Guide.md#polling-response_url)
-  - [What `response_url` is](11-Aye-Chat-API-Usage-Guide.md#what-response_url-is)
-  - [Typical polling outcomes](11-Aye-Chat-API-Usage-Guide.md#typical-polling-outcomes)
-  - [Recommended polling strategy](11-Aye-Chat-API-Usage-Guide.md#recommended-polling-strategy)
-- [Streaming updates (via polling)](11-Aye-Chat-API-Usage-Guide.md#streaming-updates-via-polling)
-- [Final result payload (via polling)](11-Aye-Chat-API-Usage-Guide.md#final-result-payload-via-polling)
-  - [Double-parse requirement](11-Aye-Chat-API-Usage-Guide.md#double-parse-requirement)
-  - [Inner assistant response schema](11-Aye-Chat-API-Usage-Guide.md#inner-assistant-response-schema)
-- [Example: curl + bash polling](11-Aye-Chat-API-Usage-Guide.md#example-curl--bash-polling)
-- [Example: browser (React/Angular) notes](11-Aye-Chat-API-Usage-Guide.md#example-browser-reactangular-notes)
-- [Error handling guidance](11-Aye-Chat-API-Usage-Guide.md#error-handling-guidance)
+- [Aye Chat API Usage Guide](11-Aye-Chat-API-Usage-Guide#aye-chat-api-usage-guide)
+- [Base URL](11-Aye-Chat-API-Usage-Guide#base-url)
+- [Authentication](11-Aye-Chat-API-Usage-Guide#authentication)
+- [Content type](11-Aye-Chat-API-Usage-Guide#content-type)
+- [Overview: async + pre-signed response URL](11-Aye-Chat-API-Usage-Guide#overview-async--pre-signed-response-url)
+- [Endpoint: `POST /invoke_cli`](11-Aye-Chat-API-Usage-Guide#endpoint-post-invoke_cli)
+  - [Request body (JSON)](11-Aye-Chat-API-Usage-Guide#request-body-json)
+  - [Response (JSON)](11-Aye-Chat-API-Usage-Guide#response-json)
+- [Polling `response_url`](11-Aye-Chat-API-Usage-Guide#polling-response_url)
+  - [What `response_url` is](11-Aye-Chat-API-Usage-Guide#what-response_url-is)
+  - [Typical polling outcomes](11-Aye-Chat-API-Usage-Guide#typical-polling-outcomes)
+  - [Recommended polling strategy](11-Aye-Chat-API-Usage-Guide#recommended-polling-strategy)
+- [Streaming updates (via polling)](11-Aye-Chat-API-Usage-Guide#streaming-updates-via-polling)
+- [Final result payload (via polling)](11-Aye-Chat-API-Usage-Guide#final-result-payload-via-polling)
+  - [Double-parse requirement](11-Aye-Chat-API-Usage-Guide#double-parse-requirement)
+  - [Inner assistant response schema](11-Aye-Chat-API-Usage-Guide#inner-assistant-response-schema)
+- [Example: curl + bash polling](11-Aye-Chat-API-Usage-Guide#example-curl--bash-polling)
+- [Example: browser (React/Angular) notes](11-Aye-Chat-API-Usage-Guide#example-browser-reactangular-notes)
+- [Error handling guidance](11-Aye-Chat-API-Usage-Guide#error-handling-guidance)
 
 </details>
 
@@ -181,44 +181,44 @@
 <details>
 <summary><strong>SonarQube Plugin (not released yet)</strong></summary>
 
-- [SonarQube Plugin (`sq`) User Guide](13-SonarQube-Plugin-(not-released-yet).md#sonarqube-plugin-sq-user-guide)
-- [1. What it does](13-SonarQube-Plugin-(not-released-yet).md#1-what-it-does)
-- [2. Installation](13-SonarQube-Plugin-(not-released-yet).md#2-installation)
-- [3. Configuration](13-SonarQube-Plugin-(not-released-yet).md#3-configuration)
-- [4. Using the `sq` command](13-SonarQube-Plugin-(not-released-yet).md#4-using-the-sq-command)
-- [5. Supported parameters](13-SonarQube-Plugin-(not-released-yet).md#5-supported-parameters)
-- [6. Example output](13-SonarQube-Plugin-(not-released-yet).md#6-example-output)
-- [7. Combining with the AI](13-SonarQube-Plugin-(not-released-yet).md#7-combining-with-the-ai)
-- [8. Troubleshooting](13-SonarQube-Plugin-(not-released-yet).md#8-troubleshooting)
-- [9. Privacy & security](13-SonarQube-Plugin-(not-released-yet).md#9-privacy--security)
-- [10. Quick reference](13-SonarQube-Plugin-(not-released-yet).md#10-quick-reference)
+- [SonarQube Plugin (`sq`) User Guide](13-SonarQube-Plugin-(not-released-yet)#sonarqube-plugin-sq-user-guide)
+- [1. What it does](13-SonarQube-Plugin-(not-released-yet)#1-what-it-does)
+- [2. Installation](13-SonarQube-Plugin-(not-released-yet)#2-installation)
+- [3. Configuration](13-SonarQube-Plugin-(not-released-yet)#3-configuration)
+- [4. Using the `sq` command](13-SonarQube-Plugin-(not-released-yet)#4-using-the-sq-command)
+- [5. Supported parameters](13-SonarQube-Plugin-(not-released-yet)#5-supported-parameters)
+- [6. Example output](13-SonarQube-Plugin-(not-released-yet)#6-example-output)
+- [7. Combining with the AI](13-SonarQube-Plugin-(not-released-yet)#7-combining-with-the-ai)
+- [8. Troubleshooting](13-SonarQube-Plugin-(not-released-yet)#8-troubleshooting)
+- [9. Privacy & security](13-SonarQube-Plugin-(not-released-yet)#9-privacy--security)
+- [10. Quick reference](13-SonarQube-Plugin-(not-released-yet)#10-quick-reference)
 
 </details>
 
 <details>
 <summary><strong>Fetch GitHub Issues Plugin</strong></summary>
 
-- [Fetch GitHub Issue Plugin](14-Fetch-GitHub-Issues-Plugin.md#fetch-github-issue-plugin)
-- [Parameters](14-Fetch-GitHub-Issues-Plugin.md#parameters)
-- [Usage Examples](14-Fetch-GitHub-Issues-Plugin.md#usage-examples)
-- [Authentication](14-Fetch-GitHub-Issues-Plugin.md#authentication)
-- [How to Get a GitHub Token](14-Fetch-GitHub-Issues-Plugin.md#how-to-get-a-github-token)
-- [Configuring the Token in Aye Chat](14-Fetch-GitHub-Issues-Plugin.md#configuring-the-token-in-aye-chat)
-- [Data Retrieved](14-Fetch-GitHub-Issues-Plugin.md#data-retrieved)
-- [Error Handling](14-Fetch-GitHub-Issues-Plugin.md#error-handling)
+- [Fetch GitHub Issue Plugin](14-Fetch-GitHub-Issues-Plugin#fetch-github-issue-plugin)
+- [Parameters](14-Fetch-GitHub-Issues-Plugin#parameters)
+- [Usage Examples](14-Fetch-GitHub-Issues-Plugin#usage-examples)
+- [Authentication](14-Fetch-GitHub-Issues-Plugin#authentication)
+- [How to Get a GitHub Token](14-Fetch-GitHub-Issues-Plugin#how-to-get-a-github-token)
+- [Configuring the Token in Aye Chat](14-Fetch-GitHub-Issues-Plugin#configuring-the-token-in-aye-chat)
+- [Data Retrieved](14-Fetch-GitHub-Issues-Plugin#data-retrieved)
+- [Error Handling](14-Fetch-GitHub-Issues-Plugin#error-handling)
 
 </details>
 
 <details>
 <summary><strong>Jira Plugin</strong></summary>
 
-- [Jira Plugin](15-Jira-Plugin.md#jira-plugin)
-- [Features](15-Jira-Plugin.md#features)
-- [Configuration](15-Jira-Plugin.md#configuration)
-- [Usage](15-Jira-Plugin.md#usage)
-- [Extracted Data](15-Jira-Plugin.md#extracted-data)
-- [Troubleshooting](15-Jira-Plugin.md#troubleshooting)
-- [Privacy & security](15-Jira-Plugin.md#privacy--security)
+- [Jira Plugin](15-Jira-Plugin#jira-plugin)
+- [Features](15-Jira-Plugin#features)
+- [Configuration](15-Jira-Plugin#configuration)
+- [Usage](15-Jira-Plugin#usage)
+- [Extracted Data](15-Jira-Plugin#extracted-data)
+- [Troubleshooting](15-Jira-Plugin#troubleshooting)
+- [Privacy & security](15-Jira-Plugin#privacy--security)
 
 </details>
 
@@ -227,16 +227,16 @@
 <details>
 <summary><strong>Troubleshooting</strong></summary>
 
-- [Troubleshooting](12-Troubleshooting.md#troubleshooting)
-- [Windows 'aye' is not recognized Issue](12-Troubleshooting.md#windows-aye-is-not-recognized-issue)
-- [Authentication and Authorization Errors](12-Troubleshooting.md#authentication-and-authorization-errors)
-- [Context is Too Large or API Calls are Slow](12-Troubleshooting.md#context-is-too-large-or-api-calls-are-slow)
-- [Starting a New Chat Session](12-Troubleshooting.md#starting-a-new-chat-session)
-- [Incorrect Files are Included in the Context](12-Troubleshooting.md#incorrect-files-are-included-in-the-context)
-- [Plugin Features Not Working (e.g., Completion, Auto-Detect)](12-Troubleshooting.md#plugin-features-not-working-eg-completion-auto-detect)
-- [Connection Errors](12-Troubleshooting.md#connection-errors)
-- [Getting Help](12-Troubleshooting.md#getting-help)
-- [Report Issues on GitHub](12-Troubleshooting.md#report-issues-on-github)
-- [Visit Us on Discord](12-Troubleshooting.md#visit-us-on-discord)
+- [Troubleshooting](12-Troubleshooting#troubleshooting)
+- [Windows 'aye' is not recognized Issue](12-Troubleshooting#windows-aye-is-not-recognized-issue)
+- [Authentication and Authorization Errors](12-Troubleshooting#authentication-and-authorization-errors)
+- [Context is Too Large or API Calls are Slow](12-Troubleshooting#context-is-too-large-or-api-calls-are-slow)
+- [Starting a New Chat Session](12-Troubleshooting#starting-a-new-chat-session)
+- [Incorrect Files are Included in the Context](12-Troubleshooting#incorrect-files-are-included-in-the-context)
+- [Plugin Features Not Working (e.g., Completion, Auto-Detect)](12-Troubleshooting#plugin-features-not-working-eg-completion-auto-detect)
+- [Connection Errors](12-Troubleshooting#connection-errors)
+- [Getting Help](12-Troubleshooting#getting-help)
+- [Report Issues on GitHub](12-Troubleshooting#report-issues-on-github)
+- [Visit Us on Discord](12-Troubleshooting#visit-us-on-discord)
 
 </details>
