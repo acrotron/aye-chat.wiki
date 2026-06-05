@@ -87,7 +87,19 @@
 
 <details>
 <summary><strong>Images<strong></summary>
+
 - [Working with Images in Aye Chat](17‐Working‐with‐Images‐in‐Aye‐Chat)
+- [Supported Image Formats](17‐Working‐with‐Images‐in‐Aye‐Chat#supported-image-formats)
+- [Method 1: Attach Image Files with '@'](17‐Working‐with‐Images‐in‐Aye‐Chat#method-1-attach-image-files-with-@)
+- [Method 2: Paste from Clipboard](17‐Working‐with‐Images‐in‐Aye‐Chat#method-2-paste-from-clipboard-with-paste-image)
+- [Model Requirements](17‐Working‐with‐Images‐in‐Aye‐Chat#model-requirements)
+- [Image Size Limits](17‐Working‐with‐Images‐in‐Aye‐Chat#image-size-limits)
+- [The `with` command and images](17‐Working‐with‐Images‐in‐Aye‐Chat#the-width-command-and-images)
+- [Known Limitations (v1)](17‐Working‐with‐Images‐in‐Aye‐Chat#known-limitations-(v1))
+- [Privacy and Security](17‐Working‐with‐Images‐in‐Aye‐Chat#privacy-and-security)
+- [Quick Reference](17‐Working‐with‐Images‐in‐Aye‐Chat#quick-reference)
+- [Troubleshooting](17‐Working‐with‐Images‐in‐Aye‐Chat#troubleshooting)
+
 </details>
 
 ---
