@@ -85,6 +85,11 @@
 
 </details>
 
+<details>
+<summary><strong>Images<strong></summary>
+- [Working with Images in Aye Chat](17‐Working‐with‐Images‐in‐Aye‐Chat)
+</details>
+
 ---
 
 <details>
