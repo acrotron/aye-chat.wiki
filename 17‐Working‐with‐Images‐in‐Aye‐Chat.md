@@ -3,7 +3,7 @@ Aye Chat supports attaching images to your AI prompts so multimodal models can s
 There are two ways to attach images:
 
 1. **`@filename`** — attach an image file from your project.
-2. **`paste-image`** — attach an image from your system clipboard. (NOT RELEASED YET)
+2. **`paste-image`** — attach an image from your system clipboard.
 
 ---
 
