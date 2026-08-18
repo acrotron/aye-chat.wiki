@@ -165,6 +165,40 @@
 </details>
 
 <details>
+<summary><strong>Tool Calling in Aye Chat</strong></summary>
+
+- [Tool Calling](18-Tool-Calling-in-Aye-Chat)
+- [Overview](18-Tool-Calling-in-Aye-Chat#overview)
+- [How It Works](18-Tool-Calling-in-Aye-Chat#how-it-works)
+- [Available Tools](18-Tool-Calling-in-Aye-Chat#available-tools)
+  - [File Operations](18-Tool-Calling-in-Aye-Chat#file-operations)
+  - [Shell Commands](18-Tool-Calling-in-Aye-Chat#shell-commands)
+  - [Web Search](18-Tool-Calling-in-Aye-Chat#web-search)
+- [Safety & Permissions](18-Tool-Calling-in-Aye-Chat#safety--permissions)
+  - [File Tool Safety](18-Tool-Calling-in-Aye-Chat#file-tool-safety)
+  - [Shell Command Permissions](18-Tool-Calling-in-Aye-Chat#shell-command-permissions)
+  - [Default Mode (Safe)](18-Tool-Calling-in-Aye-Chat#default-mode-safe)
+  - [Full Mode (Unattended)](18-Tool-Calling-in-Aye-Chat#full-mode-unattended)
+- [Configuration](18-Tool-Calling-in-Aye-Chat#configuration)
+  - [Permission Mode](18-Tool-Calling-in-Aye-Chat#permission-mode)
+  - [Web Search Provider](18-Tool-Calling-in-Aye-Chat#web-search-provider)
+- [Example Workflows](18-Tool-Calling-in-Aye-Chat#example-workflows)
+  - [Debugging a Test Failure](18-Tool-Calling-in-Aye-Chat#debugging-a-test-failure)
+  - [Understanding a Codebase](18-Tool-Calling-in-Aye-Chat#understanding-a-codebase)
+  - [Adding a Feature](18-Tool-Calling-in-Aye-Chat#adding-a-feature)
+- [Limits & Guardrails](18-Tool-Calling-in-Aye-Chat#limits--guardrails)
+- [Best Practices](18-Tool-Calling-in-Aye-Chat#best-practices)
+  - [For Users](18-Tool-Calling-in-Aye-Chat#for-users)
+  - [For the AI](18-Tool-Calling-in-Aye-Chat#for-the-ai)
+- [Troubleshooting](18-Tool-Calling-in-Aye-Chat#troubleshooting)
+- [Technical Details (Advanced)](18-Tool-Calling-in-Aye-Chat#technical-details-advanced)
+  - [Tool Request Format](18-Tool-Calling-in-Aye-Chat#tool-request-format)
+  - [Permission Modes by Tool](18-Tool-Calling-in-Aye-Chat#permission-modes-by-tool)
+  - [Snapshot Integration](18-Tool-Calling-in-Aye-Chat#snapshot-integration)
+- [Related Commands](18-Tool-Calling-in-Aye-Chat#related-commands)
+
+</details>
+<details>
 <summary><strong>Aye Chat API Usage Guide</strong></summary>
 
 - [Aye Chat API Usage Guide](11-Aye-Chat-API-Usage-Guide#aye-chat-api-usage-guide)
