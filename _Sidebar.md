@@ -226,7 +226,7 @@
 <details>
 <summary><strong>Aye Chat OpenAI-Compatible API</strong></summary>
 
-- [Aye Chat OpenAI-Compatible API](19-Aye-Chat-OpenAI‐Compatible-API#aye-chat-openai-compatible-api)
+- [Aye Chat OpenAI-Compatible API](19-Aye-Chat-OpenAI‐Compatible-API)
 - [Base URL](19-Aye-Chat-OpenAI‐Compatible-API#base-url)
 - [Authentication](19-Aye-Chat-OpenAI‐Compatible-API#authentication)
 - [Endpoints](19-Aye-Chat-OpenAI‐Compatible-API#endpoints)
