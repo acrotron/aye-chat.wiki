@@ -223,6 +223,29 @@
 
 </details>
 
+<details>
+<summary><strong>Aye Chat OpenAI-Compatible API</strong></summary>
+
+- [Aye Chat OpenAI-Compatible API](19-Aye-Chat-OpenAI‐Compatible-API#aye-chat-openai-compatible-api)
+- [Base URL](19-Aye-Chat-OpenAI‐Compatible-API#base-url)
+- [Authentication](19-Aye-Chat-OpenAI‐Compatible-API#authentication)
+- [Endpoints](19-Aye-Chat-OpenAI‐Compatible-API#endpoints)
+- [Chat completions](19-Aye-Chat-OpenAI‐Compatible-API#chat-completions)
+  - [Request](19-Aye-Chat-OpenAI‐Compatible-API#request)
+  - [Successful response](19-Aye-Chat-OpenAI‐Compatible-API#successful-response)
+  - [Supported request fields](19-Aye-Chat-OpenAI‐Compatible-API#supported-request-fields)
+  - [Unsupported request fields](19-Aye-Chat-OpenAI‐Compatible-API#unsupported-request-fields)
+- [Idempotency](19-Aye-Chat-OpenAI‐Compatible-API#idempotency)
+- [Models](19-Aye-Chat-OpenAI‐Compatible-API#models)
+  - [List models](19-Aye-Chat-OpenAI‐Compatible-API#list-models)
+  - [Get one model](19-Aye-Chat-OpenAI‐Compatible-API#get-one-model)
+- [OpenAI SDK usage](19-Aye-Chat-OpenAI‐Compatible-API#openai-sdk-usage)
+  - [Python](19-Aye-Chat-OpenAI‐Compatible-API#python)
+  - [JavaScript / TypeScript](19-Aye-Chat-OpenAI‐Compatible-API#javascript--typescript)
+- [Billing and usage](19-Aye-Chat-OpenAI‐Compatible-API#billing-and-usage)
+- [Error shape](19-Aye-Chat-OpenAI‐Compatible-API#error-shape)
+
+</details>
 
 ---
 
